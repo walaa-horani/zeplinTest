@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profuture Teknoloji Dergisi</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header-wrapper position-relative">
+        <div class="top-bar-wrapper position-relative">
+            <div class="top-bar text-white d-flex justify-content-between align-items-center px-4">
+                <!-- Left Side: Email -->
+                <div>
+                    <i class="bi bi-envelope me-1"></i> profuture@gmail.com
+                </div>
+
+                <!-- Right Side: Info -->
+                <div class="d-flex gap-4 ">
+                    <span>ISSN: <strong>2049-2050</strong></span>
+                    <span>Başlangıç: <strong>2025</strong></span>
+                    <span>Periyot: <strong>Yılda 2 Sayı</strong></span>
+                </div>
+            </div>
+        </div>
+        <div class="nav-container bg-white shadow-sm position-relative d-flex align-items-center" style="height: 80px;">
+
+            <div class="logo-box d-flex align-items-center justify-content-center">
+                <img src="images/logo.png" alt="Profuture Logo">
+            </div>
+
+            <div class="container-fluid d-flex align-items-center ps-5">
+
+                <!-- Mobile Toggle Button (Visible only on mobile) -->
+                <button class="btn d-lg-none ms-auto me-3 p-2 border-0" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#mobileMenu" aria-controls="mobileMenu">
+                    <i class="bi bi-list fs-1 text-dark"></i>
+                </button>
+
+                <!-- Desktop Menu (Hidden on mobile) -->
+                <div class="d-none d-lg-flex align-items-center gap-4 flex-grow-1 justify-content-end">
+                    <div class="home-icon-section">
+                        <a href="#"><img src="images/home.png" alt="Home" style="height: 20px;"></a>
+                    </div>
+
+                    <nav class="d-flex gap-3">
+                        <a href="#" class="nav-custom-link">Amaç ve Kapsam</a>
+                        <a href="#" class="nav-custom-link">Etik İlkeler ve Yayın Politikası</a>
+                        <a href="#" class="nav-custom-link">Makale Çağrıları</a>
+                        <a href="#" class="nav-custom-link">Sayılar</a>
+                        <a href="#" class="nav-custom-link">İletişim</a>
+                    </nav>
+
+                    <div class="d-flex align-items-center gap-2 pe-3">
+                        <a href="#" class="btn btn-primary-custom rounded-pill px-4 btn-header-lg">
+                            <i class="bi bi-people-fill me-2"></i>Dergi Kurulu
+                        </a>
+                        <a href="#" class="btn second-button text-white rounded-pill px-4 btn-header-lg">
+                            <i class="bi bi-pencil-square me-2"></i>Yazar Rehberi
+                        </a>
+                        <button class="btn btn-search ms-2"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Offcanvas -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header bg-light">
+            <h5 class="offcanvas-title fw-bold text-primary-custom" id="mobileMenuLabel">Menu</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column gap-4">
+            <nav class="nav flex-column gap-3 text-center">
+                <a href="#" class="nav-custom-link fs-5">Ana Sayfa</a>
+                <a href="#" class="nav-custom-link fs-5">Amaç ve Kapsam</a>
+                <a href="#" class="nav-custom-link fs-5">Etik İlkeler ve Yayın Politikası</a>
+                <a href="#" class="nav-custom-link fs-5">Makale Çağrıları</a>
+                <a href="#" class="nav-custom-link fs-5">Sayılar</a>
+                <a href="#" class="nav-custom-link fs-5">İletişim</a>
+            </nav>
+            <div class="d-flex flex-column gap-3 mt-auto mb-4">
+                <a href="#" class="btn btn-primary-custom rounded-pill w-100 py-3">
+                    <i class="bi bi-people-fill me-2"></i>Dergi Kurulu
+                </a>
+                <a href="#" class="btn second-button text-white rounded-pill w-100 py-3">
+                    <i class="bi bi-pencil-square me-2"></i>Yazar Rehberi
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section text-white d-flex align-items-center position-relative "
+            style="min-height: 700px;  z-index: 5; background: url('images/slide.png') no-repeat center center/cover;">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+
+                        <h2 class="text-light opacity-75  mb-4">Profuture Teknoloji Dergisi <br /> Son Sayı Yayında
+                        </h2>
+                        <p class="lead  mb-4 text-light ">Protufure teknoloji mekanizmaları
+                            değişikliği <br />
+                            alanlarında özgün akademik çalışmalar içeren <br />
+                            yeni sayıya şimdi erişin.</p>
+                        <div class="d-flex items-center gap-4 ">
+                            <div class="d-flex align-items-center ">
+                                <img src="images/cilt.png" />
+                                <span class="ms-2">Cilt: <strong> 2 </strong></span>
+                            </div>
+
+                            <div class="d-flex align-items-center ">
+                                <img src="images/Number.png" />
+                                <span class="ms-2">Sayı: <strong> 7 </strong></span>
+                            </div>
+
+
+                            <div class="d-flex align-items-center ">
+                                <img src="images/Vector.png" />
+                                <span class="ms-2">Haziran: <strong> 2025 </strong></span>
+                            </div>
+
+
+                        </div>
+
+                        <button class="btn btn-primary-custom rounded-pill  p-3 mt-4 ">Dergiyi
+                            Görüntüle <i class="bi bi-arrow-right ms-2"></i></button>
+                    </div>
+                    <div class="col-lg-6 text-center position-relative">
+                        <!-- Floating magazine cover image -->
+                        <img src="images/dergison.png" alt="Current Issue" class="img-fluid"
+                            style="position: absolute; top: 60px; left: 50%; transform: translateX(-50%) rotate(-5deg); max-width: 550px; z-index: 10; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.3));">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section style="margin-top: 70px;" class="dergi-amacı ">
+
+
+            <div class="container">
+                <h5 style="color: #676A73;">Dergi Amacı ve Kapsamı</h5>
+                <h4 class="text-dark-custom">Profuture Teknoloji Dergisi</h4>
+                <p class="w-50">Profuture Teknoloji Dergisi, 2022 yılında yayın hayatına başlayan; teknoloji, inovasyon,
+                    dijital
+                    dönüşüm ve geleceğin üretim modelleri ekseninde sosyal bilimler ile mühendislik ve fen bilimlerini
+                    bir araya getiren, uluslararası hakemli ve açık erişimli bir akademik yayındır.</p>
+
+
+                <button class="btn rounded-pill p-3 mt-4">
+                    Detay
+                    <i class="bi bi-arrow-right ms-5 arrow-bold"></i>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- Journals / Issues Section -->
+        <section class="py-5 bg-light Journals">
+            <div class="container">
+                <div class="d-flex justify-content-between align-items-center mb-5 ">
+                    <div class="bg-white p-2">
+                        <span class="text-muted small text-uppercase fw-bold">Sayılar</span>
+                        <div class="d-flex align-items-center ">
+                            <h2 class="fw-bold ">Dergiler</h2>
+                            <i class="bi left-arr p-2 bi-arrow-left ms-5 arrow-bold cursor-pointer"></i>
+                            <i class="bi right-arr p-2 bi-arrow-right ms-2 arrow-bold cursor-pointer active"></i>
+                        </div>
+                    </div>
+                    <a href="#" class="btn side-button rounded-pill px-4">Tümünü Göster -></a>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Issue Card 1 -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden cursor-pointer">
+                            <div class="row g-0 h-100">
+                                <div class="col-5  d-flex align-items-center justify-content-center p-2">
+                                    <img src="images/maskGroup.png" class="img-fluid rounded" alt="Cover">
+                                </div>
+                                <div class="col-7 ">
+                                    <div class="card-body d-flex flex-column justify-content-between h-100">
+                                        <div class="flex flex-column">
+                                            <span
+                                                class="rounded-5 badge bg-info text-white mb-2 float-end">Yeni</span><br />
+                                            <span class=" badge-details badge bg-info text-white mb-2 ">Dergi</span>
+                                            <h6 class="card-title fw-bold">Teknoloji ve Dijital Dergisi</h6>
+                                            <p class="card-text small  mb-1"><i class="bi bi-journal"></i>
+                                                Cilt: <strong>1</strong> | Sayı: <strong>1</strong></p>
+                                            <i class="bi bi-calendar"></i> <strong class="card-text small "> Aralık
+                                                2022</strong>
+                                        </div>
+
+                                        <div class="d-flex gap-2 mt-3">
+
+                                            <a href="#"
+                                                class="btn eye-icon btn-primary-custom btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-eye"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-download"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Issue Card 2 (Duplicate for layout) -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden cursor-pointer">
+                            <div class="row g-0 h-100">
+                                <div class="col-5  d-flex align-items-center justify-content-center p-2">
+                                    <img src="images/maskGroup.png" class="img-fluid rounded" alt="Cover">
+                                </div>
+                                <div class="col-7">
+                                    <div class="card-body d-flex flex-column justify-content-between h-100">
+                                        <div class="flex flex-column">
+                                            <span
+                                                class=" rounded-5 badge bg-info text-white mb-2 float-end">Yeni</span><br />
+                                            <span
+                                                class="rounded-3 badge-details badge bg-info text-white mb-2 ">Dergi</span>
+                                            <h6 class="card-title fw-bold">Teknoloji ve Dijital Dergisi</h6>
+                                            <p class="card-text small  mb-1"><i class="bi bi-journal"></i>
+                                                Cilt: <strong>1</strong> | Sayı: <strong>1</strong></p>
+                                            <i class="bi bi-calendar "></i> <strong class="card-text small "> Aralık
+                                                2022</strong>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#"
+                                                class="btn eye-icon btn-primary-custom btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-eye"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-download"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Issue Card 3 -->
+                    <!-- Issue Card 3 -->
+                    <div class="col-lg-4 col-md-6 col-12">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden cursor-pointer ">
+                            <div class="row g-0 h-100 ">
+                                <div
+                                    class="col-5 position-relative d-flex align-items-center justify-content-center p-2">
+                                    <span style="padding: 16px 12px; font-size: 14px; top: 35%;"
+                                        class="badge-vertical">Son
+                                        Sayı</span>
+                                    <img src="images/maskGroup.png" class="img-fluid rounded" alt="Cover">
+                                </div>
+                                <div class="col-7">
+                                    <div class="card-body cards d-flex flex-column justify-content-between h-100">
+                                        <div class="flex flex-column">
+                                            <span
+                                                class=" rounded-5 badge bg-info text-white mb-2 float-end rounded-3">Yeni</span><br />
+                                            <span class=" badge-details badge bg-info text-white mb-2 ">Dergi</span>
+                                            <h6 class="card-title fw-bold">Teknoloji ve Dijital Dergisi</h6>
+                                            <p class="card-text small  mb-1"><i class="bi bi-journal"></i>
+                                                Cilt: <strong>1</strong> | Sayı: <strong>1</strong></p>
+                                            <i class="bi bi-calendar"></i> <strong class="card-text small "> Aralık
+                                                2022</strong>
+                                        </div>
+                                        <div class="d-flex gap-2 mt-3">
+                                            <a href="#"
+                                                class="btn eye-icon btn-primary-custom btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-eye"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-download"></i></a>
+                                            <a href="#"
+                                                class="btn btn-outline-secondary btn-sm rounded-circle d-flex align-items-center justify-content-center"
+                                                style="width: 32px; height: 32px;"><i class="bi bi-arrow-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action / Banner -->
+        <section class="cta-section py-5">
+            <div class="container">
+                <div class="cta-wrapper d-flex align-items-center justify-content-between position-relative rounded-4 p-4"
+                    style="background: url('images/MaskgroupDergiler.png') no-repeat center center/cover; min-height: 400px;">
+
+                    <!-- Left Image -->
+                    <div class="cta-left position-relative z-2">
+                        <img src="images/dergiler.png" alt="Dergiler" class="img-fluid">
+                    </div>
+
+                    <!-- Center Content -->
+                    <div class="cta-content text-center mx-3 position-relative z-2" style="max-width: 550px;">
+                        <div
+                            class="text-danger mb-2 d-flex flex-column align-items-center justify-content-center gap-2">
+                            <img src="images/promotion.png" />
+                            <span class="fw-bold text-uppercase" style="letter-spacing: 1px;">Makale Çağrısı</span>
+                        </div>
+
+                        <h3 class="fw-bold mb-3 " style="color: var(--color-primary);">Türkiye Ulusal Dijital
+                            Veri ve Altyapıları</h3>
+
+                        <p class=" small mb-4 ">
+                            Bu dosya kapsamında; ulusal ölçekte dijital veri yönetimi, kamu
+                            ve özel sektörde teknoloji altyapıları, yapay zeka uygulamaları,
+                            büyük veri analitiği, siber güvenlik, akıllı sistemler ve dijital
+                            dönüşüm odaklı özgün, güncel ve disiplinlerarası akademik
+                            çalışmalar değerlendirilecektir.
+                        </p>
+
+                        <a href="#" class="btn btn-danger rounded-pill  py-2 ">
+                            Makale Gönder <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+
+                    <!-- Right Image -->
+                    <div class="cta-right position-relative z-2">
+                        <img src="images/rightImage.png" alt="Makale Çağrısı Detay" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles List -->
+        <section class="py-5">
+            <div class="container">
+                <div class="row ">
+                    <!-- Sidebar / Current Issue Cover -->
+                    <div class="col-lg-4  mb-4">
+                        <div class="card latest-issue-card border-0 shadow rounded-4 position-relative">
+
+                            <span class="badge-vertical">Son Sayı</span>
+
+                            <img src="images/GüncelYazılar.png" class="card-img-top p-1" alt="Latest Issue">
+
+                            <div
+                                class="card-footer bg-white border-0 text-center d-flex align-items-center justify-content-center gap-3  py-3">
+                                <button class="btn  rounded-pill ">
+                                    <i class="bi bi-download"></i>
+                                </button>
+                                <a href="#" class="btn rounded-pill     mb-2">
+                                    <i class="bi bi-eye"></i> Görüntüle
+                                </a>
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Articles List -->
+                    <div class="col-lg-8">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <div>
+                                <h5 class="text-muted small">Profuture Teknoloji Dergisi</h5>
+                                <h3 class="fw-bold text-danger">Güncel Yazılar</h3>
+                            </div>
+                            <a href="#" class="btn side-button rounded-pill px-4">Tümünü Göster -></a>
+                        </div>
+
+                        <!-- Article Item 1 -->
+                        <div class="card mb-3 border bg-white shadow-sm rounded-4 p-2">
+                            <div class="card-body d-flex align-items-center flex-wrap cursor-pointer">
+                                <div class="flex-grow-1 ">
+                                    <span class="badge bg-primary-custom mb-2">Araştırma Makalesi</span>
+                                    <h5 class="card-title fw-bold mb-1">Türkiye'nin Teknoloji Politikaları ve Döngüsel
+                                        Ekonomi</h5>
+                                    <div class=" small">
+                                        <span class="me-3"><i class="bi bi-file-earmark-text"></i> Sayfa:
+                                            <strong>12-28</strong></span>
+                                        <span><img src="images/author.png" /> Elif Başkaya Acar, Emre Torun, Halil
+                                            Başar</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 ms-auto mt-3 mt-lg-0 buttons">
+                                    <button class="btn  border rounded-circle"><i class="bi bi-printer"></i></button>
+                                    <button class="btn  border rounded-circle"><i class="bi bi-download"></i></button>
+                                    <button
+                                        class="btn btn-primary-custom text-white rounded-pill px-3">Görüntüle</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article Item 2 -->
+                        <div class="card mb-3 border bg-white shadow-sm rounded-4 p-2">
+                            <div class="card-body d-flex align-items-center flex-wrap cursor-pointer">
+                                <div class="flex-grow-1 ">
+                                    <span class="badge bg-primary-custom mb-2">Araştırma Makalesi</span>
+                                    <h5 class="card-title fw-bold mb-1">Türkiye'nin Teknoloji Politikaları ve Döngüsel
+                                        Ekonomi
+                                    </h5>
+                                    <div class=" small">
+                                        <span class="me-3"><i class="bi bi-file-earmark-text"></i> Sayfa:
+                                            <strong>29-45</strong></span>
+                                        <span><img src="images/author.png" />Elif Başkaya Acar,  Emre Taran,  Halil
+                                            Başar</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 ms-auto mt-3 mt-lg-0 buttons">
+                                    <button class="btn  border rounded-circle"><i class="bi bi-printer"></i></button>
+                                    <button class="btn  border rounded-circle"><i class="bi bi-download"></i></button>
+                                    <button
+                                        class="btn btn-primary-custom text-white rounded-pill px-3">Görüntüle</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Article Item 3 -->
+                        <div class="card mb-3 border bg-white shadow-sm rounded-4 p-2">
+                            <div class="card-body d-flex align-items-center flex-wrap cursor-pointer">
+                                <div class="flex-grow-1 ">
+                                    <span class="badge bg-primary-custom mb-2">Araştırma Makalesi</span>
+                                    <h5 class="card-title fw-bold mb-1">Türkiye'nin Teknoloji Politikaları ve Döngüsel
+                                        Ekonomi
+                                    </h5>
+                                    <div class=" small">
+                                        <span class="me-3"><i class="bi bi-file-earmark-text"></i> Sayfa:
+                                            <strong>46-60</strong></span>
+                                        <span><img src="images/author.png" />Elif Başkaya Acar,  Emre Taran,  Halil
+                                            Başar</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 ms-auto mt-3 mt-lg-0 buttons">
+                                    <button class="btn  border rounded-circle"><i class="bi bi-printer"></i></button>
+                                    <button class="btn  border rounded-circle"><i class="bi bi-download"></i></button>
+                                    <button
+                                        class="btn btn-primary-custom text-white rounded-pill px-3">Görüntüle</button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <!-- Article Item 4 -->
+                        <div class="card mb-3 border bg-white shadow-sm rounded-4 p-2">
+                            <div class="card-body d-flex align-items-center flex-wrap cursor-pointer">
+                                <div class="flex-grow-1 ">
+                                    <span class="badge bg-primary-custom mb-2">Araştırma Makalesi</span>
+                                    <h5 class="card-title fw-bold mb-1">Türkiye'nin Teknoloji Politikaları ve Döngüsel
+                                        Ekonomi
+                                    </h5>
+                                    <div class=" small">
+                                        <span class="me-3"><i class="bi bi-file-earmark-text"></i> Sayfa:
+                                            <strong>46-60</strong></span>
+                                        <span><img src="images/author.png" /> Elif Başkaya Acar,  Emre Taran,  Halil
+                                            Başar</span>
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 ms-auto mt-3 mt-lg-0 buttons">
+                                    <button class="btn  border rounded-circle"><i class="bi bi-printer"></i></button>
+                                    <button class="btn  border rounded-circle"><i class="bi bi-download"></i></button>
+                                    <button
+                                        class="btn btn-primary-custom text-white rounded-pill px-3">Görüntüle</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <!-- Footer -->
+    <footer class="footer-wrapper">
+        <div class="footer-main py-5 text-white">
+            <div class="container">
+                <div class="row gy-4 mb-4">
+                    <!-- Editor -->
+                    <div class="col-lg-4 d-flex align-items-start gap-3">
+                        <div class="footer-icon-box">
+                            <i class="bi bi-person-badge"></i>
+                        </div>
+                        <div>
+                            <span class="d-block text-white-50 small mb-1">Dergi Editörü</span>
+                            <h6 class="fw-bold mb-1">Prof. Dr. Elif Başkaya Acar</h6>
+                            <a href="mailto:elif@gmail.com" class="text-danger text-decoration-none small"><i
+                                    class="bi bi-envelope-fill me-1"></i> elif@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <!-- Mail -->
+                    <div class="col-lg-4 d-flex align-items-start gap-3">
+                        <div class="footer-icon-box">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div>
+                            <span class="d-block text-white-50 small mb-1">Mail Adresi</span>
+                            <h6 class="fw-bold mb-0">profuture@gmail.com</h6>
+                        </div>
+                    </div>
+
+                    <!-- Publisher -->
+                    <div class="col-lg-4 d-flex align-items-start gap-3">
+                        <div class="footer-icon-box">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div>
+                            <span class="d-block text-white-50 small mb-1">Profuture Teknoloji Yayınevi</span>
+                            <p class="mb-0 small fw-bold">Ahmet Kemal Mahallesi 1245. Cadde No: 10
+                                Çankaya/Ankara</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Disclaimer -->
+                <div class="footer-disclaimer pt-4 mt-4 border-top border-secondary border-opacity-25">
+                    <p class="small text-white-50 fst-italic mb-0 text-center">
+                        Bu sitede yer alan tüm yazılı, görsel ve uygulama içerikleri kaynak gösterilmeden kullanılamaz.
+                        Site içerisinde sunulan bilgiler yalnızca bilgilendirme amacıyla hazırlanmış olup, bu bilgilerin
+                        kullanımından doğabilecek her türlü sorumluluk kullanıcıya aittir. Siteye erişim sağlayan
+                        kullanıcılar, bu şartları okumuş, anlamış ve kabul etmiş sayılır.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="footer-copyright py-3 text-center text-white">
+            <div class="container">
+                <span class="small fw-medium">Profuture Teknoloji - Tüm Hakları Saklıdır. &copy; 2025</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

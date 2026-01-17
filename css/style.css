@@ -1,0 +1,734 @@
+/* 
+ * Profuture Landing Page - Detailed Styles
+ * ------------------------------------
+ */
+
+:root {
+  /* Colors */
+  --color-primary: #273D89;
+  /* Main Blue */
+  --color-primary-hover: #1e256b;
+  --color-primary-dark: #001542;
+
+  --color-secondary: #00C3D0;
+  /* Cyan/Teal */
+  --color-accent: #DB0D15;
+  /* Red */
+  --color-accent-hover: #9D0006;
+  --color-text-dark: #2A2C31;
+  --color-text-grey: #676A73;
+  --color-bg-light: #F8F9FA;
+  --color-border: #ACB1C6;
+  --color-disabled: #E7EAF5;
+  --color-active-button: #EBEFFF;
+  --color-green-button: #A8B95E;
+  --color-green-button--hover: #2B3016;
+  /* Typography */
+  --font-inter: 'Inter', sans-serif;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.07);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+  --shadow-hover: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+body {
+  font-family: var(--font-inter);
+  color: var(--color-text-dark);
+  background-color: #FAFAFA;
+  overflow-x: hidden;
+  /* Prevent scroll from rotated hero image */
+}
+
+/* --- Typography Overrides --- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.text-primary-custom {
+  color: var(--color-primary) !important;
+}
+
+.text-accent {
+  color: var(--color-accent) !important;
+}
+
+/* --- Buttons --- */
+.btn {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary-custom {
+  background-color: var(--color-primary);
+  color: white;
+  border: 1px solid var(--color-primary);
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--color-primary-hover);
+  color: white;
+  transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+  color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.btn-danger {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+}
+
+.btn-danger:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
+/* --- Components --- */
+
+/* Navbar */
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.5rem;
+  letter-spacing: -0.5px;
+}
+
+/* تأكد أن الحاوية تعطي الأولوية لليمين */
+.nav-container {
+  justify-content: flex-end !important;
+}
+
+/* لضمان بقاء أيقونة الهوم في مكانها إذا كانت منفصلة */
+.home-icon-fixed {
+  position: absolute;
+  left: 300px;
+  /* بعد صندوق اللوجو مباشرة */
+}
+
+.nav-link {
+  color: var(--color-text-dark);
+  font-weight: 500;
+  margin-right: 1rem;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--color-primary) !important;
+}
+
+
+
+
+
+
+
+/* Cards */
+.card {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover) !important;
+}
+
+/* Journal Cards specifically */
+.card-journal img {
+  object-fit: cover;
+}
+
+/* Badges */
+.badge {
+  font-weight: 500;
+  padding: 0.5em 0.8em;
+}
+
+
+
+
+
+
+
+.dergi-amacı h6 {
+  color: var(--color-text-grey);
+  font-size: 16px;
+}
+
+.dergi-amacı h4 {
+  color: var(--color-primary);
+
+}
+
+.dergi-amacı p {
+  color: var(--color-text-dark);
+  font-size: 16px;
+}
+
+.bg-dark-custom {
+  background-color: var(--color-primary-dark);
+  font-weight: medium;
+}
+
+/* --- Header Styles --- */
+.header-wrapper {
+  z-index: 1000;
+}
+
+/* Top Bar with Diagonal Cut */
+.top-bar-wrapper {
+  position: relative;
+  overflow: visible;
+}
+
+.top-bar {
+  position: relative;
+  /* Use radial gradient to create the "white curve" cutout at the bottom-left of this bar */
+  background: radial-gradient(circle at 25px 250px, transparent 150px, #001542 150px);
+  /* Fallback or base height control if needed, essentially creates the dark bar with a transparent hole */
+  /* OR simpler approach: margin + border-radius */
+
+  /* We will use the margin + border-radius approach for a cleaner "swoosh" */
+  margin-left: 350px;
+  padding-left: 70px !important;
+  background-color: #001542;
+  border-bottom-left-radius: 60px;
+  /* Creates the curve */
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar>div {
+  position: relative;
+  z-index: 2;
+}
+
+.logo-box {
+  background-color: var(--color-primary);
+  width: 450px;
+  height: 130px;
+  z-index: 10;
+  border-top-right-radius: 100px;
+  padding-top: 20px;
+  margin-top: -50px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Responsive Navbar & Header adjustments */
+@media (max-width: 991px) {
+  .logo-box {
+    width: auto;
+    height: auto;
+    margin-top: 0;
+    border-radius: 0;
+    background-color: transparent;
+    padding: 10px;
+  }
+
+  /* Assuming logo is white, we invert it to be dark on the white navbar backdrop */
+  .logo-box img {
+    max-height: 40px;
+    width: auto;
+    filter: invert(1) brightness(0.2);
+    /* Makes white logo dark/black (adjust based on actual logo color) */
+  }
+
+  .top-bar-wrapper {
+    display: none !important;
+  }
+
+  .nav-container {
+    height: 70px !important;
+    padding: 0 1rem !important;
+    justify-content: space-between !important;
+    /* Ensure logo left, toggle right */
+  }
+
+  .container-fluid.ps-5 {
+    padding: 0 !important;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* Reset margins for inner containers on mobile */
+  .home-icon-section {
+    display: none;
+    /* Hide home icon on mobile if simplistic approach */
+  }
+
+  .container-fluid.d-flex.align-items-center.ps-5>div {
+    margin-left: 0 !important;
+  }
+}
+
+
+/* Specific Buttons */
+.btn-lime {
+  background-color: #A4CE5E;
+  color: white;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.btn-lime:hover {
+  background-color: #8bb34b;
+  color: white;
+}
+
+/* Header Buttons - Larger */
+.btn-header-lg {
+  padding: 0.75rem 2rem !important;
+  /* Larger padding */
+  font-size: 1rem !important;
+  /* Larger text */
+  font-weight: 600 !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  /* Fixed height for consistency */
+}
+
+.btn-search {
+  width: 48px;
+  /* Match height of buttons */
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background: white;
+  color: var(--color-text-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.Journals a:hover {
+  color: white;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+.dergi-amacı button {
+  border: 1px solid var(--color-border);
+  transition: all 0.3s ease;
+}
+
+.dergi-amacı button:hover {
+
+  color: white;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-search:hover {
+  background-color: var(--color-bg-light);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.badge-details {
+  background-color: var(--color-active-button) !important;
+  color: var(--color-primary) !important;
+}
+
+
+
+.arrow-bold {
+  -webkit-text-stroke: 1px currentColor;
+  font-size: 16px;
+}
+
+
+
+.arrow-bold.active {
+
+  border: 1px solid var(--color-primary);
+}
+
+.Journals h2 {
+  color: var(--color-primary);
+}
+
+.Journals .left-arr {
+  background-color: var(--color-disabled) !important;
+  border-radius: 10px;
+  color: var(--color-text-grey);
+}
+
+.Journals .right-arr {
+  background-color: var(--color-active-button) !important;
+  border-radius: 10px;
+  color: var(--color-primary);
+}
+
+
+.nav-custom-link {
+  color: var(--color-text-dark);
+  font-weight: 600;
+  font-size: 1rem;
+
+  padding: 0.5rem 1rem;
+
+  text-decoration: none;
+  margin: 0 5px;
+
+}
+
+.nav-custom-link:hover {
+  color: var(--color-primary);
+}
+
+.text-lime {
+  color: #A4CE5E !important;
+}
+
+.latest-issue-card {
+  position: relative;
+  background: #fff;
+  border-radius: 20px;
+  z-index: 1;
+}
+
+.latest-issue-card::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 13px;
+
+  /* stroke */
+  border: 2px solid rgba(255, 120, 120, 0.45);
+
+
+  box-shadow:
+    0 0 6px rgba(216, 0, 21, 0.25),
+    0 0 12px rgba(216, 0, 21, 0.15);
+
+  background: transparent;
+  z-index: -1;
+}
+
+.buttons button:hover {
+  background-color: var(--color-primary-dark);
+  color: white;
+}
+
+
+.cta-right {
+  position: absolute;
+  right: 10px;
+  top: -66px;
+  width: auto;
+  z-index: 10;
+}
+
+.card-footer button {
+  border-color: var(--color-border);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+
+
+.card-footer button:hover {
+
+  color: white;
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+.card-footer a {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.card-footer a:hover {
+  background-color: var(--color-primary-dark);
+  color: white;
+}
+
+.side-button {
+  color: var(--color-text-dark);
+  border: 1px solid var(--color-border) !important;
+}
+
+.side-button:hover {
+  background-color: var(--color-primary-dark);
+  color: white;
+
+
+
+}
+
+.second-button {
+  background-color: var(--color-green-button) !important;
+}
+
+.second-button:hover {
+  background-color: var(--color-green-button--hover) !important;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.Journals a:hover {
+  background-color: var(--color-primary-dark) !important;
+  color: white;
+}
+
+.badge-vertical {
+  position: absolute;
+  top: 40%;
+  left: -7px;
+
+  background-color: #D80015;
+  color: #fff;
+
+  padding: 23px 18px;
+  font-size: 20px;
+  font-weight: 700;
+
+  border-top-left-radius: 18px;
+  border-bottom-left-radius: 18px;
+
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+
+  box-shadow: 0 6px 14px rgba(216, 0, 21, 0.35);
+
+  z-index: 5;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+
+/* Responsive Customizations */
+@media (max-width: 991px) {
+  /* ... Previous Navbar styles are handled above ... */
+
+  .hero-section {
+    text-align: center;
+    padding-top: 6rem;
+    /* Increased padding to account for fixed header if any, or just visual balance */
+    padding-bottom: 4rem;
+    background-position: center bottom !important;
+    display: flex;
+    /* Use flexbox for vertical stacking */
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  /* Re-order elements if necessary, but standard flow works for Text -> Image */
+
+  .hero-section h2 {
+    font-size: 2rem;
+    /* Slightly larger for impact */
+    margin-top: 1rem;
+    line-height: 1.3;
+  }
+
+  .hero-section p.lead {
+    font-size: 1.1rem;
+    margin-bottom: 2rem !important;
+  }
+
+  .hero-section .d-flex.items-center.gap-4 {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem !important;
+    margin-bottom: 2rem;
+  }
+
+  .hero-section .d-flex.items-center.gap-4>div {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 10px;
+    border-radius: 8px;
+  }
+
+  .hero-section img[alt="Current Issue"] {
+    position: static !important;
+    transform: none !important;
+    margin-top: 2rem;
+    max-width: 350px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    rotate: -5deg !important;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.4));
+  }
+
+  /* CTA Section */
+  .cta-wrapper {
+    flex-direction: column;
+    text-align: center;
+    padding: 2rem !important;
+    background-image: none !important;
+    background-color: #F8F9FA;
+
+    height: auto !important;
+  }
+
+  .cta-left,
+  .cta-right {
+    display: none;
+  }
+
+  .cta-content {
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+
+  /* Generals */
+  .container-fluid {
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+  }
+
+  .dergi-amacı {
+    text-align: center;
+  }
+
+  .dergi-amacı p {
+    width: 100% !important;
+  }
+}
+
+/* Adjustments for Laptop/Tablet Desktop mode (992px - 1350px) to prevent overlap */
+@media (min-width: 992px) and (max-width: 1350px) {
+  .logo-box {
+    width: 280px !important;
+    /* Significantly reduce from 450px */
+    padding-top: 25px;
+    /* Adjust padding to center visual if needed */
+  }
+
+  .logo-box img {
+    max-width: 180px;
+    /* Ensure logo image scales down */
+  }
+
+  /* Update Top Bar margin for this specific breakpoint to match the smaller logo width (280px) */
+  .top-bar {
+    margin-left: 260px !important;
+    padding-left: 40px !important;
+    /* Adjust padding for tighter space */
+  }
+
+  .nav-custom-link {
+    font-size: 0.8rem;
+    /* Smaller font */
+    padding: 0.5rem 0.3rem;
+    /* Further Reduced padding */
+    margin: 0;
+  }
+
+  .d-flex.gap-3 {
+    gap: 0.2rem !important;
+    /* Tighten gap */
+  }
+
+  .d-flex.gap-4 {
+    gap: 0.5rem !important;
+    /* Tighten main block gaps */
+  }
+
+  .btn-header-lg {
+    padding: 0.5rem 0.8rem !important;
+    /* Smaller buttons */
+    font-size: 0.8rem !important;
+    height: 38px;
+  }
+
+  .btn-search {
+    width: 38px;
+    height: 38px;
+    font-size: 1rem;
+  }
+
+  .home-icon-section {
+    margin-right: auto !important;
+    padding-left: 10px;
+  }
+
+
+  .cta-left {
+    align-self: flex-end;
+  }
+
+  .container-fluid.ps-5 {
+    padding-left: 0.5rem !important;
+  }
+
+  /* Ground the CTA images so they don't float too high */
+  .cta-left,
+  .cta-right {
+    align-self: flex-end;
+  }
+
+  /* Hide 'Dergi Kurulu' icon or text if very tight, or just rely on the sizing above */
+}
+
+@media (max-width: 992px) {
+
+  /* Restore home icon placement on desktop if needed */
+  .home-icon-section {
+    margin-left: 3rem !important;
+  }
+}
+
+/* --- New Footer Styles --- */
+.footer-wrapper {
+  width: 100%;
+}
+
+.footer-main {
+  background-color: #161F3C;
+}
+
+
+
+.footer-icon-box {
+  width: 45px;
+  height: 45px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.footer-disclaimer p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+
+.footer-copyright {
+  background-color: var(--color-accent);
+  /* Red background */
+}
